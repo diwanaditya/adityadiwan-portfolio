@@ -3,173 +3,429 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Aditya Diwan — computer engineer working across quantitative computing, AI research, and reliable software systems.">
-  <meta name="theme-color" content="#f7f8fa">
-  <title>Aditya Diwan | Research & Engineering</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <meta name="description" content="Aditya Diwan — academic portfolio, research, publications, quantitative computing, AI systems, and software engineering projects.">
+  <meta name="theme-color" content="#ffffff">
+  <title>Aditya Diwan | Academic Portfolio</title>
   <link rel="stylesheet" href="style.css">
-  <script defer src="script.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="nav-wrap">
-      <a class="wordmark" href="#home" aria-label="Aditya Diwan home">AD<span>.</span></a>
-      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav">
-        <span></span><span></span>
-      </button>
-      <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+  <header class="mobile-bar">
+    <a href="#about" class="mobile-brand">Aditya Diwan</a>
+    <button id="menuToggle" class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="avatar" aria-label="Aditya Diwan initials">AD</div>
+      <h1>Aditya Diwan</h1>
+      <p class="role">Computer Engineering · Independent Research</p>
+      <p class="bio">I build and study computational systems across quantitative finance, machine learning, multi-agent AI, and distributed software.</p>
+      <div class="side-rule"></div>
+      <ul class="profile-list">
+        <li><span>Location</span>Ahmedabad, India</li>
+        <li><span>Education</span>Silver Oak University</li>
+        <li><span>Focus</span>Quantitative computing &amp; AI</li>
+      </ul>
+      <div class="social-links">
+        <a href="mailto:diwanaditya964@gmail.com">Email</a>
+        <a href="https://github.com/diwanaditya" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="https://github.com/diwanaditya/adityadiwan-portfolio" target="_blank" rel="noopener">Website source ↗</a>
+      </div>
+      <div class="side-rule"></div>
+      <p class="side-small">This site is a detailed record of selected work. Project descriptions distinguish implemented features, experiments, submissions, and known limitations.</p>
+    </aside>
+
+    <main id="main" class="main">
+      <nav class="navigation" id="navigation" aria-label="Main navigation">
+        <a href="#about" class="active">About</a>
         <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
         <a href="#projects">Projects</a>
         <a href="#experience">Experience</a>
         <a href="#education">Education</a>
-        <a class="nav-contact" href="#contact">Get in touch <span>↗</span></a>
+        <a href="#skills">Skills</a>
       </nav>
-    </div>
-  </header>
 
-  <main id="main">
-    <section class="hero section-shell" id="home">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> COMPUTER ENGINEERING · RESEARCH & DEVELOPMENT</p>
-        <h1>Building systems.<br><span>Testing ideas.</span></h1>
-        <p class="hero-intro">I’m Aditya Diwan, a computer engineer interested in quantitative computing, AI evaluation, and dependable software systems. I enjoy taking technical ideas from mathematical foundations to working implementations—and measuring what actually works.</p>
-        <div class="hero-actions">
-          <a class="button button-dark" href="#projects">Explore my work <span>↘</span></a>
-          <a class="text-link" href="https://github.com/diwanaditya" target="_blank" rel="noreferrer">GitHub profile ↗</a>
+      <section class="intro section" id="about">
+        <p class="eyebrow">ACADEMIC &amp; RESEARCH PORTFOLIO</p>
+        <h2>Aditya Diwan</h2>
+        <p class="lead">I am a computer engineering graduate interested in the design, analysis, and evaluation of computational systems.</p>
+        <p>My work spans quantitative finance, numerical methods, AI safety and multi-agent systems, machine learning, and distributed systems. I enjoy taking an idea beyond a short prototype: implementing the underlying method, testing its assumptions, comparing it with baselines, documenting what worked, and being explicit about what did not.</p>
+        <p>This portfolio provides more context than a résumé. Each project includes its motivation, technical approach, implementation details, evaluation notes, and links to the source repository where available.</p>
+        <div class="quick-facts">
+          <div><strong>8.16 / 10</strong><span>B.Tech CGPA</span></div>
+          <div><strong>2026</strong><span>B.Tech completed</span></div>
+          <div><strong>Research</strong><span>Quant · AI · Systems</span></div>
         </div>
-        <div class="hero-meta">
-          <div><span class="meta-label">BASED IN</span><strong>Ahmedabad, India</strong></div>
-          <div><span class="meta-label">FOCUS</span><strong>Quantitative methods · AI systems</strong></div>
+      </section>
+
+      <section class="section" id="research">
+        <p class="eyebrow">01 — RESEARCH INTERESTS</p>
+        <h2>Research directions</h2>
+        <div class="research-grid">
+          <article><h3>Quantitative finance &amp; numerical methods</h3><p>Monte Carlo and quasi-Monte Carlo simulation, derivative pricing, portfolio optimisation, tail-risk estimation, volatility modelling, statistical validation, and reproducible computational experiments.</p></article>
+          <article><h3>Multi-agent AI &amp; AI safety</h3><p>Coordination failures in decentralised language-model systems, feedback amplification, adaptive collaboration strategies, evaluation methodology, and mechanisms for making model behaviour more reliable.</p></article>
+          <article><h3>Machine learning &amp; evaluation</h3><p>Representation learning, face-verification evaluation, model calibration, explainability, careful metric selection, and transparent reporting of experimental limitations.</p></article>
+          <article><h3>Distributed systems</h3><p>Consensus protocols, fault injection, linearizability, durable state, network partitions, secure node-to-node communication, and operational correctness.</p></article>
         </div>
-      </div>
-      <aside class="hero-aside" aria-label="Profile snapshot">
-        <div class="monogram">AD<span>.</span></div>
-        <div class="aside-rule"></div>
-        <p class="aside-kicker">CURRENT INTERESTS</p>
-        <ul>
-          <li>Quantitative finance & numerical methods</li>
-          <li>LLM evaluation and AI risk measurement</li>
-          <li>Distributed systems & reliability</li>
-        </ul>
-        <p class="aside-note">Curiosity, evidence, and engineering discipline.</p>
-      </aside>
-      <div class="hero-index">01 <span>/ 05</span></div>
-    </section>
+      </section>
 
-    <section class="section-shell section-block" id="research">
-      <div class="section-heading">
-        <div><p class="eyebrow">01 — RESEARCH</p><h2>Questions worth<br>measuring.</h2></div>
-        <p class="section-lede">My research work combines implementation with evaluation: define a measurable question, build a reproducible experiment, and report both positive and negative results.</p>
-      </div>
-      <article class="feature-card">
-        <div class="feature-topline"><span class="tag">AI SECURITY · BLACK-BOX EVALUATION</span><span class="mono">2025 — 2026</span></div>
-        <h3>AMJLSF: Autonomous Multi-Jurisdictional LLM Security Framework</h3>
-        <p class="feature-description">A black-box framework for evaluating language-model behaviour across adversarial prompts, hallucination-related signals, and regulatory risk dimensions. The project developed a structured 400-question evaluation bank and compared multiple open and hosted language models.</p>
-        <div class="metric-row">
-          <div><strong>400</strong><span>structured evaluation prompts</span></div>
-          <div><strong>96.0%</strong><span>detector accuracy in the reported GPT-4o-mini experiment</span></div>
-          <div><strong>0.9186</strong><span>MCC in that experiment</span></div>
+      <section class="section" id="publications">
+        <p class="eyebrow">02 — PUBLICATIONS &amp; RESEARCH WRITING</p>
+        <h2>Research output</h2>
+
+        <article class="publication">
+          <div class="pub-year">2026</div>
+          <div>
+            <h3>AMJLSF: A Black-Box Approach to Multi-Dimensional Security Auditing and Regulatory Risk Scoring</h3>
+            <p class="pub-meta">A. Diwan, S. Shah, S. Khara · CICON 2026 · Track 1: AI and Data Science · Paper 369</p>
+            <p>Presented at CICON 2026, 8–10 October 2026. The work introduces a black-box evaluation approach for assessing language-model behaviour across multiple dimensions and translating observed behaviour into structured risk reporting.</p>
+            <p class="status-note">Conference presentation recorded in the portfolio. Add the official proceedings DOI or paper PDF here when available.</p>
+          </div>
+        </article>
+
+        <article class="publication">
+          <div class="pub-year">2026</div>
+          <div>
+            <h3>COSMOS: Collaborative Strategy Meta-Optimization via Self-Reflective Restructuring</h3>
+            <p class="pub-meta">Aditya Diwan · NeurIPS 2026 submission</p>
+            <p>Research on multi-agent LLM systems that can inspect the structure of their collaboration and revise it during task execution. The repository describes a typed strategy hypergraph, a reflection layer, a strategy synthesis and validation layer, and a Context Transplant Protocol for changing the collaboration structure mid-episode.</p>
+            <p class="status-note">Listed as a submission in the project repository; no acceptance is claimed here.</p>
+            <a class="text-link" href="https://github.com/diwanaditya/cosmos-mas" target="_blank" rel="noopener">Code and reproducibility materials ↗</a>
+          </div>
+        </article>
+
+        <article class="publication">
+          <div class="pub-year">2025</div>
+          <div>
+            <h3>Agentic Feedback Vortex: Formalising an Emergent Failure Mode in Decentralised Multi-Agent LLM Architectures</h3>
+            <p class="pub-meta">Aditya Diwan · Repository records submission to Springer IntelliSys (LNNS), 2025</p>
+            <p>Studies a proposed failure mode in which inter-agent feedback can amplify token-level errors into a self-reinforcing cascade that degrades task completion. The work combines a dynamical-system model, graph analysis, reproducible experiments, mitigation strategies, and multi-judge evaluation.</p>
+            <p class="status-note">The repository records a submission; publication or acceptance status is not asserted.</p>
+            <a class="text-link" href="https://github.com/diwanaditya/afv-repo" target="_blank" rel="noopener">Code, experiments and paper assets ↗</a>
+          </div>
+        </article>
+
+        <article class="publication">
+          <div class="pub-year">2025</div>
+          <div>
+            <h3>Post-Quantum Cryptographic Algorithms for Practical Deployment in 5G/6G Networks: A Comprehensive Analysis with Novel Hybrid Deployment Model</h3>
+            <p class="pub-meta">Aditya Diwan · Research manuscript and reproducibility repository · September 2025</p>
+            <p>Compares post-quantum cryptographic families in a 5G/6G deployment context and proposes a staged hybrid migration model combining classical and post-quantum mechanisms. The repository includes experiment scripts and a paper source file.</p>
+            <p class="status-note">The repository includes simulated timing results; these should be read as results from the stated test setup, not universal device benchmarks.</p>
+            <a class="text-link" href="https://github.com/diwanaditya/pqc-5g6g-hybrid" target="_blank" rel="noopener">Research repository ↗</a>
+          </div>
+        </article>
+
+        <article class="publication">
+          <div class="pub-year">Research</div>
+          <div>
+            <h3>The Economic Scaling Law: Measuring Dollar-Cost Deflation in Frontier Language Model Training, 2020–2025</h3>
+            <p class="pub-meta">Reproducibility package and empirical analysis</p>
+            <p>A computational analysis package built around a 25-model dataset. The scripts reproduce regressions, bootstrap confidence intervals, leave-one-out sensitivity checks, architecture comparisons, forecasts, and supplementary statistical diagnostics. Cost and FLOPs inputs are identified in the repository as public modelled estimates.</p>
+            <a class="text-link" href="https://github.com/diwanaditya/Economic-scaling-law-paper" target="_blank" rel="noopener">Dataset and analysis code ↗</a>
+          </div>
+        </article>
+      </section>
+
+      <section class="section" id="projects">
+        <p class="eyebrow">03 — SELECTED TECHNICAL WORK</p>
+        <h2>Projects</h2>
+        <p class="section-lead">A closer look at the systems I have designed, implemented, and evaluated. The project notes below follow the scope and limitations documented in their repositories.</p>
+
+        <div class="project-tools">
+          <label class="sr-only" for="projectSearch">Search projects</label>
+          <input id="projectSearch" type="search" placeholder="Search projects, methods, or technologies…">
+          <div class="filters" role="group" aria-label="Filter projects">
+            <button class="filter active" data-filter="all">All</button>
+            <button class="filter" data-filter="quant">Quant finance</button>
+            <button class="filter" data-filter="ai">AI &amp; ML</button>
+            <button class="filter" data-filter="systems">Systems</button>
+            <button class="filter" data-filter="tools">Tools</button>
+          </div>
         </div>
-        <p class="fine-print">Reported metrics are experiment-specific and should be interpreted within the dataset and evaluation design described in the paper.</p>
-        <div class="card-footer"><span>First author · Lead developer</span><a href="https://github.com/diwanaditya/amjlsf" target="_blank" rel="noreferrer">View research repository ↗</a></div>
-      </article>
-      <div class="publication-strip">
-        <div><p class="eyebrow">CONFERENCE PUBLICATION</p><h3>AMJLSF: A Black-Box Approach to Multi-Dimensional Security Auditing and Regulatory Risk Scoring</h3><p>A. Diwan, S. Shah, S. Khara · CICON 2026 · Track 1: AI and Data Science · Paper 369 · Presented 8–10 October 2026.</p></div>
-        <span class="publication-mark">CICON<br>2026</span>
-      </div>
-    </section>
 
-    <section class="section-shell section-block" id="projects">
-      <div class="section-heading">
-        <div><p class="eyebrow">02 — SELECTED WORK</p><h2>From models<br>to systems.</h2></div>
-        <p class="section-lede">A selection of engineering projects spanning numerical finance, portfolio construction, distributed computing, and applied machine learning.</p>
-      </div>
-      <div class="project-grid">
-        <article class="project-card project-featured">
-          <div class="project-number">01 / QUANTITATIVE FINANCE</div>
-          <h3>Quant Monte Carlo</h3>
-          <p>A research-oriented quantitative finance toolkit covering stochastic processes, Monte Carlo and quasi-Monte Carlo simulation, derivatives pricing, Greeks, and tail-risk analysis.</p>
-          <div class="project-pills"><span>Python</span><span>NumPy / SciPy</span><span>FastAPI</span><span>React</span></div>
-          <div class="project-bottom"><span>85 automated tests</span><a href="https://github.com/diwanaditya/quant-mc" target="_blank" rel="noreferrer">Explore repository ↗</a></div>
-        </article>
-        <article class="project-card">
-          <div class="project-number">02 / PORTFOLIO RESEARCH</div>
-          <h3>Portfolio Optimizer</h3>
-          <p>Portfolio construction and risk analysis with Markowitz, Black–Litterman, risk parity, CVaR/CDaR, hierarchical risk parity, and bias-aware walk-forward backtesting.</p>
-          <div class="project-pills"><span>Python</span><span>Optimization</span><span>Risk</span></div>
-          <div class="project-bottom"><span>Research implementation</span><a href="https://github.com/diwanaditya/portfolio_optimizer_" target="_blank" rel="noreferrer">Explore repository ↗</a></div>
-        </article>
-        <article class="project-card">
-          <div class="project-number">03 / DISTRIBUTED SYSTEMS</div>
-          <h3>Raft-KV</h3>
-          <p>A replicated key-value store built around Raft consensus, with log replication, durable write-ahead logging, restart recovery, snapshots, and fault-injection testing.</p>
-          <div class="project-pills"><span>Rust</span><span>Tokio</span><span>Consensus</span></div>
-          <div class="project-bottom"><span>Reliability & consistency</span><a href="https://github.com/diwanaditya/raft-kv-2" target="_blank" rel="noreferrer">Explore repository ↗</a></div>
-        </article>
-        <article class="project-card">
-          <div class="project-number">04 / APPLIED ML</div>
-          <h3>NEURALIS / FaceOS</h3>
-          <p>A browser-based computer-vision experimentation project exploring face-related detection and tracking workflows, landmarks, head pose, and liveness concepts.</p>
-          <div class="project-pills"><span>JavaScript</span><span>Computer Vision</span><span>Browser ML</span></div>
-          <div class="project-bottom"><span>Experimental prototype</span><a href="https://github.com/diwanaditya/faceos" target="_blank" rel="noreferrer">Explore repository ↗</a></div>
-        </article>
-        <article class="project-card">
-          <div class="project-number">05 / SYSTEMS TOOLING</div>
-          <h3>SysInspector</h3>
-          <p>A system-monitoring dashboard built to surface machine and process information through a lightweight Python web application.</p>
-          <div class="project-pills"><span>Python</span><span>Flask</span><span>psutil</span></div>
-          <div class="project-bottom"><span>Developer tooling</span><a href="https://github.com/diwanaditya/SysInspector" target="_blank" rel="noreferrer">Explore repository ↗</a></div>
-        </article>
-      </div>
-    </section>
+        <div class="project-list" id="projectList">
+          <article class="project" data-category="quant" data-search="quant monte carlo engine gbm merton jump diffusion sobol quasi monte carlo options greeks var cvar garch heston sabr american exotic portfolio risk backtesting">
+            <div class="project-top"><span class="project-type">QUANTITATIVE FINANCE</span><span class="project-year">Research &amp; engineering</span></div>
+            <h3>Quant Monte Carlo Engine</h3>
+            <p class="project-summary">A modular simulation and risk-analysis platform covering single-asset pricing, portfolio risk, strategy stress testing, volatility calibration, and reproducible model comparisons.</p>
+            <div class="tag-row"><span>Python</span><span>NumPy</span><span>SciPy</span><span>FastAPI</span><span>React</span><span>Monte Carlo</span></div>
+            <details><summary>Project details</summary>
+              <div class="detail-content">
+                <h4>Problem and objective</h4><p>Build a research-oriented engine that makes simulation assumptions inspectable and compares numerical methods rather than returning a single opaque price or risk number.</p>
+                <h4>Implemented workflows</h4>
+                <ul>
+                  <li><b>Single-asset simulation:</b> Geometric Brownian Motion and Merton jump-diffusion paths; European option pricing; VaR/CVaR; pseudo-random and Sobol quasi-Monte Carlo sampling; Delta, Gamma, Vega, and Theta by bump-and-revalue with common random numbers.</li>
+                  <li><b>Portfolio risk:</b> correlated multi-asset simulation using Cholesky-based Gaussian or Student-t models, plus historical block bootstrap; outputs include VaR, CVaR, drawdown distributions, correlations, and diversification analysis.</li>
+                  <li><b>Strategy stress testing:</b> resampling of trade logs or synthetic win-rate/payoff assumptions to produce equity-curve, drawdown, Sharpe-ratio, and probability-of-ruin distributions.</li>
+                  <li><b>Model validation:</b> Kupiec and Christoffersen VaR backtests, alongside GARCH(1,1) and EWMA volatility forecasting.</li>
+                  <li><b>Research mode:</b> head-to-head experiments comparing Sobol with pseudo-random sampling, GARCH with EWMA, jump-diffusion with GBM, Student-t with Gaussian VaR, and historical bootstrap with parametric simulation.</li>
+                </ul>
+                <h4>Advanced model library</h4><p>The API also exposes Heston stochastic volatility, SABR, Longstaff–Schwartz American-option pricing, Dupire local volatility, exotic options (barrier, Asian, lookback, digital, and basket), control variates, importance sampling, Heston calibration, and automated PDF risk reports.</p>
+                <h4>Research contribution and validation</h4><p>A hybrid tail-risk estimator combines Sobol QMC, importance sampling, and a control-variate correction. The documented finding is conditional: it performs best at extreme confidence levels (99.9%+), while plain Sobol performs better at moderate confidence. External benchmarks against QuantLib, py_vollib, Riskfolio-Lib, and SciPy also helped identify and fix a theta annualisation bug.</p>
+                <p>The repository documents 85 backend tests, including pricing convergence, Greeks sanity checks, VaR backtesting behaviour, volatility-model checks, and option-model consistency properties. Live market-data connectivity was not end-to-end verified in the original build environment, and the README documents that limitation.</p>
+                <h4>Architecture</h4><p>FastAPI backend, numerical simulation modules, React/TypeScript frontend, sample datasets, benchmark scripts, generated figures, and a LaTeX paper. A single <code>python reproduce.py</code> command regenerates benchmark outputs, figures, tables, and the paper PDF.</p>
+                <a class="text-link" href="https://github.com/diwanaditya/quant-mc" target="_blank" rel="noopener">Explore repository ↗</a>
+              </div>
+            </details>
+          </article>
 
-    <section class="section-shell section-block" id="experience">
-      <div class="section-heading">
-        <div><p class="eyebrow">03 — EXPERIENCE</p><h2>Working with<br>people, too.</h2></div>
-        <p class="section-lede">Leadership and initiative outside the codebase have shaped how I plan, communicate, and deliver work with teams.</p>
-      </div>
-      <div class="timeline">
+          <article class="project" data-category="quant" data-search="adc optimization allocation engine portfolio optimizer markowitz black litterman risk parity cvar c dar bayesian entropy pooling hmm regimes factor risk backtesting execution paper trading alpaca">
+            <div class="project-top"><span class="project-type">QUANTITATIVE FINANCE</span><span class="project-year">Research platform</span></div>
+            <h3>ADC Optimization &amp; Allocation Engine</h3>
+            <p class="project-summary">A broader portfolio research and allocation platform that grew from a set of optimizers into a system for backtesting, risk analysis, execution modelling, paper trading, APIs, and reporting.</p>
+            <div class="tag-row"><span>Python</span><span>pandas</span><span>PyTorch</span><span>FastAPI</span><span>Bayesian methods</span><span>Portfolio theory</span></div>
+            <details><summary>Project details</summary>
+              <div class="detail-content">
+                <h4>Portfolio construction</h4><p>Core optimizers include Markowitz mean–variance (maximum Sharpe, minimum volatility, target return/risk, quadratic utility and efficient frontier), Black–Litterman views, Equal Risk Contribution and custom risk-budget parity, Hierarchical Risk Parity, and CVaR/CDaR optimisation using the Rockafellar–Uryasev formulation.</p>
+                <h4>Advanced estimation and risk</h4><ul>
+                  <li>Entropy pooling for distribution views using KL-divergence minimisation.</li>
+                  <li>CVaR risk parity, Gaussian-HMM regime switching, robust/resampled frontiers, factor risk decomposition, and historical/Student-t stress scenarios.</li>
+                  <li>Bayesian expected-return shrinkage, Normal-Inverse-Wishart estimation, and hierarchical partial pooling.</li>
+                </ul>
+                <h4>Backtesting and execution</h4><p>Walk-forward backtesting includes safeguards and explicit assumptions for look-ahead bias, point-in-time universe membership, survivorship bias, corporate actions, transaction costs, spreads, commissions, market impact, borrow costs, slippage, liquidity limits, and no-trade bands. Execution models include Almgren–Chriss and temporary/permanent market impact. Multi-period work includes Li–Ng optimisation and scenario-based model-predictive control.</p>
+                <h4>Paper-trading and infrastructure</h4><p>The repository includes a paper-trading loop using Alpaca, risk checks, order-management abstractions, SQLite persistence, structured hash-chained audit logs, retry/backoff and circuit-breaker components, a FastAPI service, tenant/billing scaffolding, dashboards, and HTML tearsheets.</p>
+                <h4>Experimental work and honest results</h4><p>Reinforcement-learning agents (PPO, SAC, and DQN) are explicitly marked experimental and are disabled by default in the production/API path. A Shrinkage-Adaptive CVaR Risk Parity research experiment produced a documented null result: no statistically detectable improvement over plain CVaR Risk Parity at the tested sample size. The repository preserves that result rather than presenting the hypothesis as a success.</p>
+                <p><b>Scope:</b> this is a personal quant-research and engineering project, not a hedge fund, investment vehicle, or production trading operation. The repository explicitly identifies what remains outside scope for real-capital use.</p>
+                <a class="text-link" href="https://github.com/diwanaditya/portfolio_optimizer_" target="_blank" rel="noopener">Explore repository ↗</a>
+              </div>
+            </details>
+          </article>
+
+          <article class="project" data-category="ai" data-search="cosmos collaborative strategy meta optimization self reflective restructuring multi agent llm typed hypergraph reflection context transplant protocol">
+            <div class="project-top"><span class="project-type">MULTI-AGENT AI</span><span class="project-year">2026 submission</span></div>
+            <h3>COSMOS — Collaborative Strategy Meta-Optimization</h3>
+            <p class="project-summary">A multi-agent architecture designed to inspect and restructure its collaboration strategy while a task is still in progress, rather than keeping the initial team topology fixed.</p>
+            <div class="tag-row"><span>Python</span><span>LLMs</span><span>LangGraph</span><span>NetworkX</span><span>Hypergraphs</span><span>Evaluation</span></div>
+            <details><summary>Project details</summary>
+              <div class="detail-content">
+                <h4>Core idea</h4><p>COSMOS represents an agent collaboration strategy as a typed hypergraph. A reflection layer diagnoses structural issues across five quality dimensions; a meta layer synthesises and validates a revised strategy; and a task layer executes the task under the current strategy.</p>
+                <h4>Context Transplant Protocol</h4><p>The Context Transplant Protocol (CTP) is used to hot-swap the collaboration strategy within an episode. The system exposes parameters for reflection interval, quality threshold, and a maximum rewrite budget, making the restructuring process explicit and bounded.</p>
+                <h4>Evaluation reported in the repository</h4><ul>
+                  <li>ScienceBoard SQS: 7.52 compared with the listed baseline 6.61 (+13.8%).</li>
+                  <li>CogMaze-XL TCR: 68.1% compared with 58.9% (+15.6%).</li>
+                  <li>DistributedCodeBench IPR: 67.0% compared with 55.0% (+21.8%).</li>
+                </ul>
+                <p>The repository reports paired t-tests with p &lt; 0.01 across three seeds. These are the project's reported benchmark results, not independently verified claims in this portfolio.</p>
+                <h4>Implementation and reproducibility</h4><p>Modules cover the collaborative strategy hypergraph, reflection critics (coverage, topology, role drift), strategy synthesis and validation, context transplant, quality scoring, and orchestration. The repository includes benchmark runners, a 50-problem distributed-code benchmark harness, tests, and a reproducibility checklist.</p>
+                <p class="status-note">The repository labels this work a NeurIPS 2026 submission. This portfolio does not imply acceptance.</p>
+                <a class="text-link" href="https://github.com/diwanaditya/cosmos-mas" target="_blank" rel="noopener">Explore repository ↗</a>
+              </div>
+            </details>
+          </article>
+
+          <article class="project" data-category="ai" data-search="agentic feedback vortex afv decentralised multi agent llm feedback loops dynamical system graph spectral analysis mitigation hallucination multi judge">
+            <div class="project-top"><span class="project-type">AI SAFETY &amp; MULTI-AGENT SYSTEMS</span><span class="project-year">2025 research</span></div>
+            <h3>Agentic Feedback Vortex (AFV)</h3>
+            <p class="project-summary">A formal model of an emergent failure mode in decentralised multi-agent LLM systems, where feedback between agents can amplify small errors into a self-reinforcing cascade.</p>
+            <div class="tag-row"><span>Python</span><span>NetworkX</span><span>NumPy</span><span>Graph analysis</span><span>Reproducible experiments</span></div>
+            <details><summary>Project details</summary>
+              <div class="detail-content">
+                <h4>Research question</h4><p>Under what structural and feedback conditions can decentralised agent collaboration become unstable, and what interventions can reduce amplification or improve recovery?</p>
+                <h4>Model and metrics</h4><p>The repository implements a dynamical-system model, graph utilities and spectral analysis, multi-judge hallucination measurement, and metrics including task-completion rate, convergence time, and AFV intensity. It also documents a closed-form criticality-threshold proposal dependent on feedback depth and coupling.</p>
+                <h4>Experiments</h4><p>Eight reproducible experiment scripts cover onset versus agent count, task-completion heatmaps, convergence under mitigations, token-echo amplification, hallucination-rate distributions, a pilot LLM-in-the-loop experiment, multi-judge validation, and robustness under heterogeneous graphs. The repository includes processed traces from MAST-Data, AgentBench, and CrewAI, plus vector figures and notebooks.</p>
+                <h4>Mitigation mechanisms</h4><p>Three approaches are implemented for comparison: signal dampening, circuit breakers, and hierarchical gating.</p>
+                <p class="status-note">The repository records submission to Springer IntelliSys (LNNS) in 2025. Acceptance status is not claimed.</p>
+                <a class="text-link" href="https://github.com/diwanaditya/afv-repo" target="_blank" rel="noopener">Explore repository ↗</a>
+              </div>
+            </details>
+          </article>
+
+          <article class="project" data-category="ai" data-search="neuralis faceos facial cognition console face detection head pose liveness anti spoofing arcface cosface magface adaface pytorch gradcam">
+            <div class="project-top"><span class="project-type">MACHINE LEARNING &amp; COMPUTER VISION</span><span class="project-year">Research prototype</span></div>
+            <h3>NEURALIS — Facial Cognition Console (FaceOS)</h3>
+            <p class="project-summary">A client-side facial-analysis interface paired with a from-scratch PyTorch research scaffold for comparing face-recognition margin losses and evaluation metrics.</p>
+            <div class="tag-row"><span>JavaScript</span><span>TensorFlow.js</span><span>PyTorch</span><span>ArcFace</span><span>Grad-CAM</span><span>t-SNE / UMAP</span></div>
+            <details><summary>Project details</summary>
+              <div class="detail-content">
+                <h4>Browser-side console</h4><p>The README describes a browser-only runtime with no backend or network calls at runtime. It combines face detection, facial landmarks, per-track head-pose estimates, liveness signals, an anti-spoof ensemble, geometry measurements, and local biometric memory. The interface exposes component signals rather than hiding them behind one unexplained verdict.</p>
+                <h4>Research scaffold</h4><p>The PyTorch component implements and evaluates ArcFace, CosFace, MagFace, and AdaFace, with gradient verification and explainability outputs. The project includes ROC curves, Grad-CAM examples, embedding projections, score distributions, experiment logs, and an architecture handbook.</p>
+                <h4>Reported evaluation and limitations</h4><p>The disclosed run used the non-face proxy dataset <code>sklearn.datasets.load_digits</code>, CPU-only, and a single seed because attempts to obtain Olivetti Faces and LFW were blocked by the development environment. The README explicitly says these figures must not be presented as face-recognition accuracy claims.</p>
+                <p>On that proxy evaluation, the reported AUC values were 0.9584 (ArcFace), 0.9235 (CosFace), 0.9471 (MagFace), and 0.9202 (AdaFace). The strict TAR@FAR=0.001 metric differentiated the methods more clearly than verification accuracy. A separate magnitude-quality experiment contradicted the initial hypothesis and is documented with a proposed mechanistic explanation.</p>
+                <a class="text-link" href="https://github.com/diwanaditya/faceos" target="_blank" rel="noopener">Explore repository and results ↗</a>
+              </div>
+            </details>
+          </article>
+
+          <article class="project" data-category="systems" data-search="raft kv rust distributed key value store raft consensus linearizability fault injection tls snapshot wal leader election">
+            <div class="project-top"><span class="project-type">DISTRIBUTED SYSTEMS</span><span class="project-year">Systems engineering</span></div>
+            <h3>Raft-KV — Replicated Key-Value Store</h3>
+            <p class="project-summary">A Rust distributed key-value store built around a from-scratch Raft consensus implementation, with durable storage, snapshotting, fault injection, linearizability checking, and mutual TLS.</p>
+            <div class="tag-row"><span>Rust</span><span>Tokio</span><span>Raft</span><span>TCP</span><span>Mutual TLS</span><span>Fault injection</span></div>
+            <details><summary>Project details</summary>
+              <div class="detail-content">
+                <h4>Consensus and replication</h4><p>The node state machine implements leader election with randomized timeouts and PreVote, log replication, conflict backtracking, majority-based commit advancement, snapshot installation, and a leader-lease read path. Writes are acknowledged only after majority commitment.</p>
+                <h4>Durability and recovery</h4><p>A write-ahead log is append-only and fsyncs before an RPC reply is sent. Term/vote metadata and snapshot boundaries are persisted, and nodes recover from the latest snapshot plus the remaining log suffix.</p>
+                <h4>Correctness testing</h4><p>The repository includes a Wing–Gong/Lowe-style linearizability checker and a fault-injection harness that can introduce partitions, crashes/restarts, latency, message reordering, duplication, and corruption. Integration tests cover elections, replication, deletes, deduplication across leader changes, and minority-partition behaviour.</p>
+                <h4>Secure transport</h4><p>The TCP transport supports mutual TLS. The repository documents real cluster checks in which normal client operations worked over TLS, while unauthenticated plain-TCP and certificates from an untrusted CA were rejected.</p>
+                <h4>Operational interface</h4><p>Each node can expose a lightweight live HTTP dashboard showing role, term, commit index, peers, and the replicated key-value table. Set/Delete operations from the dashboard use the same Raft client path.</p>
+                <a class="text-link" href="https://github.com/diwanaditya/raft-kv-2" target="_blank" rel="noopener">Explore repository ↗</a>
+              </div>
+            </details>
+          </article>
+
+          <article class="project" data-category="tools" data-search="matrix forge linear algebra workbench numpy scipy sympy matplotlib gaussian elimination rref svd eigenvalues jordan form pca markov chain">
+            <div class="project-top"><span class="project-type">SCIENTIFIC COMPUTING</span><span class="project-year">Desktop application</span></div>
+            <h3>MATRIX FORGE — Linear Algebra Workbench</h3>
+            <p class="project-summary">A graphical desktop application for solving linear systems, exploring matrix decompositions, studying eigenstructure, and visualising numerical linear-algebra concepts.</p>
+            <div class="tag-row"><span>Python</span><span>NumPy</span><span>SciPy</span><span>SymPy</span><span>Matplotlib</span><span>Tkinter</span></div>
+            <details><summary>Project details</summary>
+              <div class="detail-content">
+                <h4>Solvers and decompositions</h4><p>Supports Ax=b with unique, infinite, or inconsistent solution classification; Gaussian elimination with partial or full pivoting; RREF; least squares; Jacobi and Gauss–Seidel iterative solvers; LU, QR, SVD, Cholesky, Schur, and Hessenberg decompositions.</p>
+                <h4>Eigenanalysis and matrix functions</h4><p>Includes eigenvalues/eigenvectors, Hermitian eigenanalysis, symbolic Jordan normal form, matrix exponential, square root, logarithm, and integer matrix powers.</p>
+                <h4>Applied analysis and visualisation</h4><p>Additional tools cover matrix properties and norms, Gram–Schmidt orthonormalisation, PCA, vector operations, Markov-chain steady states, matrix arithmetic, exact symbolic operations, SVD image compression, quadratic forms, and linear regression. The interface presents numerical results, intermediate steps, graphs, and vector visualisations.</p>
+                <a class="text-link" href="https://github.com/diwanaditya/MATRIX_FORGE" target="_blank" rel="noopener">Explore repository ↗</a>
+              </div>
+            </details>
+          </article>
+
+          <article class="project" data-category="tools" data-search="autexel android on device ai scan digitize export OCR camera excel invoice pdf">
+            <div class="project-top"><span class="project-type">ANDROID APPLICATION</span><span class="project-year">Mobile application</span></div>
+            <h3>Autexel — Scan, Digitize, Export</h3>
+            <p class="project-summary">An Android application concept focused on scanning documents and converting captured information into editable spreadsheet and invoice workflows, with on-device processing as a core design goal.</p>
+            <div class="tag-row"><span>Android</span><span>Kotlin</span><span>ML Kit OCR</span><span>PDF</span><span>Excel</span></div>
+            <details><summary>Project details</summary>
+              <div class="detail-content">
+                <h4>Application structure</h4><p>The repository describes separate splash, home, camera, spreadsheet-editor, and invoice-editor screens. Supporting utilities include text parsing, Excel export, PDF generation, and file handling.</p>
+                <h4>Privacy and distribution preparation</h4><p>The project is designed around on-device AI with no runtime API or internet dependency for its central workflow. Its repository includes Android release configuration, FileProvider setup, ProGuard/resource shrinking, app-bundle configuration, a privacy-policy HTML file, store-listing copy, and Play Store graphic assets.</p>
+                <p class="status-note">The repository documents a release-preparation checklist. This portfolio does not claim that the app is already published on Google Play.</p>
+                <a class="text-link" href="https://github.com/diwanaditya/Autexel" target="_blank" rel="noopener">Explore repository ↗</a>
+              </div>
+            </details>
+          </article>
+
+          <article class="project" data-category="tools" data-search="netscope network intelligence ASN IP ISP BGPView RIPEstat PeeringDB RDAP geolocation traceroute CLI">
+            <div class="project-top"><span class="project-type">NETWORK INTELLIGENCE TOOL</span><span class="project-year">CLI utility</span></div>
+            <h3>NetScope — Network Intelligence CLI</h3>
+            <p class="project-summary">A terminal-based utility that aggregates public network intelligence for ASNs, IP addresses, and internet service providers into a structured report.</p>
+            <div class="tag-row"><span>Python</span><span>Requests</span><span>RDAP</span><span>BGP data</span><span>CLI</span></div>
+            <details><summary>Project details</summary>
+              <div class="detail-content">
+                <h4>Data aggregation</h4><p>Accepts an ASN, IP address, or organisation name and collects information from sources including BGPView, RIPEstat, PeeringDB, RDAP, and IP-geolocation services.</p>
+                <h4>Output and analysis</h4><p>Produces terminal-friendly reports or JSON for automation, including organisation details, announced IPv4/IPv6 prefixes, sampled geolocation, peering relationships, technical and abuse contacts, and warnings. Optional active analysis can perform ping and traceroute checks.</p>
+                <h4>Usability</h4><p>Includes local caching for repeated lookups, optional prefix expansion, and optional dependencies for enriched IP/network information. Designed to run on Linux, macOS, and Windows.</p>
+                <a class="text-link" href="https://github.com/diwanaditya/NetScope" target="_blank" rel="noopener">Explore repository ↗</a>
+              </div>
+            </details>
+          </article>
+
+          <article class="project" data-category="tools" data-search="sysinspector system monitor flask psutil cpu memory disk network dashboard">
+            <div class="project-top"><span class="project-type">SYSTEMS TOOL</span><span class="project-year">Monitoring dashboard</span></div>
+            <h3>SysInspector — System Monitoring Dashboard</h3>
+            <p class="project-summary">A lightweight Flask dashboard for observing local system performance and I/O behaviour in real time.</p>
+            <div class="tag-row"><span>Python</span><span>Flask</span><span>psutil</span><span>HTML</span></div>
+            <details><summary>Project details</summary>
+              <div class="detail-content">
+                <h4>Monitoring features</h4><p>Collects CPU utilisation and per-core statistics, CPU frequency, memory usage, disk capacity and I/O, and network upload/download activity using psutil.</p>
+                <h4>Implementation</h4><p>The README describes a compact single-file Flask application intended for local observation, with a straightforward Python installation and local browser interface.</p>
+                <p class="status-note">The project documentation recommends keeping the development server on localhost or a trusted network unless authentication and production hosting are added.</p>
+                <a class="text-link" href="https://github.com/diwanaditya/SysInspector" target="_blank" rel="noopener">Explore repository ↗</a>
+              </div>
+            </details>
+          </article>
+
+          <article class="project" data-category="ai" data-search="economic scaling law frontier language model training cost flops econometrics bootstrap regression">
+            <div class="project-top"><span class="project-type">EMPIRICAL AI RESEARCH</span><span class="project-year">Reproducibility package</span></div>
+            <h3>Economic Scaling Law — Frontier Model Training Costs</h3>
+            <p class="project-summary">A reproducible empirical analysis of dollar-cost changes in frontier language-model training from 2020 to 2025.</p>
+            <div class="tag-row"><span>Python</span><span>pandas</span><span>Statistics</span><span>Bootstrap</span><span>Econometrics</span></div>
+            <details><summary>Project details</summary>
+              <div class="detail-content">
+                <h4>Dataset and analysis</h4><p>The package contains a 25-model dataset with benchmark scores, training-cost estimates, FLOPs, architecture, organisation, and derived indices. A single analysis script runs regressions, bootstrap resampling, leave-one-out sensitivity analysis, architecture comparisons, forecasts, and figure generation.</p>
+                <h4>Statistical diagnostics</h4><p>A supplementary script computes effect sizes, Welch tests, likelihood-ratio tests, Durbin–Watson, variance-inflation factors, multi-benchmark correlations, and transformation-robustness checks. Fixed random seeds and recorded resampling settings support reproducibility.</p>
+                <h4>Data qualification</h4><p>The repository identifies training-cost and FLOPs figures as public modelled estimates, not audited financial statements.</p>
+                <a class="text-link" href="https://github.com/diwanaditya/Economic-scaling-law-paper" target="_blank" rel="noopener">Explore repository ↗</a>
+              </div>
+            </details>
+          </article>
+
+          <article class="project" data-category="systems" data-search="post quantum cryptography 5g 6g hybrid deployment kyber dilithium sphincs rsa ecc">
+            <div class="project-top"><span class="project-type">CRYPTOGRAPHIC SYSTEMS RESEARCH</span><span class="project-year">2025</span></div>
+            <h3>Hybrid Post-Quantum Cryptography for 5G/6G</h3>
+            <p class="project-summary">A comparative study and simulation package examining post-quantum cryptographic algorithms and a staged hybrid migration model for future mobile networks.</p>
+            <div class="tag-row"><span>Python</span><span>NumPy</span><span>Post-quantum cryptography</span><span>5G / 6G</span></div>
+            <details><summary>Project details</summary>
+              <div class="detail-content">
+                <h4>Research scope</h4><p>Compares lattice-based and hash-based post-quantum families, including Kyber, Saber, Dilithium, and SPHINCS+, against classical RSA/ECC baselines in a 5G/6G context.</p>
+                <h4>Hybrid deployment concept</h4><p>The proposed migration model uses staged classical-plus-PQC operation, threat-responsive switching, and eventual full-PQC deployment. The manuscript discusses possible algorithm roles for subscriber identity protection and authentication.</p>
+                <h4>Experimental material</h4><p>The repository includes a Python experiment runner, timing summaries, LaTeX manuscript source, and bibliography. Results are tied to the documented CPU-proxy setup and should not be generalised to all network hardware.</p>
+                <a class="text-link" href="https://github.com/diwanaditya/pqc-5g6g-hybrid" target="_blank" rel="noopener">Explore repository ↗</a>
+              </div>
+            </details>
+          </article>
+
+          <article class="project" data-category="tools" data-search="pacghost terminal game python curses pacman maze ghost">
+            <div class="project-top"><span class="project-type">PERSONAL SOFTWARE PROJECT</span><span class="project-year">Side project</span></div>
+            <h3>PacGhost — Terminal Maze Game</h3>
+            <p class="project-summary">A terminal-based Pac-Man-inspired game featuring keyboard movement, chasing enemies, collectible items, a bomb mechanic, and replay flow.</p>
+            <div class="tag-row"><span>Python</span><span>Terminal UI</span><span>Game logic</span></div>
+            <details><summary>Project details</summary>
+              <div class="detail-content"><p>The player navigates a maze, collects all items, and avoids enemies. Arrow keys control movement, B drops a temporary enemy-freezing bomb, and Q quits. The game includes a win screen with completion time and a replay option after death.</p><a class="text-link" href="https://github.com/diwanaditya/PacGhost" target="_blank" rel="noopener">Explore repository ↗</a></div>
+            </details>
+          </article>
+        </div>
+        <p id="noProjects" class="empty-state" hidden>No projects match that search. Try another term or category.</p>
+      </section>
+
+      <section class="section" id="experience">
+        <p class="eyebrow">04 — EXPERIENCE &amp; LEADERSHIP</p>
+        <h2>Experience</h2>
         <article class="timeline-item">
           <div class="timeline-date">NOV 2023 — PRESENT</div>
-          <div><h3>Volunteer Trek Instructor & Travel Manager</h3><p class="timeline-org">Invincible NGO</p><p>Supported the planning and delivery of 15+ camps, coordinated groups of 200+ participants, and guided 100+ volunteers. Also initiated the “Jog and Joy” community activity.</p></div>
+          <div><h3>Invincible NGO</h3><p class="timeline-role">Volunteer Trek Instructor &amp; Travel Manager</p>
+            <ul>
+              <li>Supported the organisation and delivery of local and national trekking camps.</li>
+              <li>Coordinated participant logistics and group operations, including large groups of more than 200 participants.</li>
+              <li>Guided and supported volunteers and contributed to the “Jog and Joy” initiative.</li>
+              <li>Contributed to more than 15 camps across the volunteering period.</li>
+            </ul>
+          </div>
         </article>
         <article class="timeline-item">
-          <div class="timeline-date">DEC 2025 — JUN 2026</div>
-          <div><h3>Founder — Aarohan</h3><p class="timeline-org">Early-stage financial guidance initiative</p><p>Explored an SIP and mutual-fund guidance platform, spoke with business owners, CEOs, and financial advisers, and tested the idea through startup events. The experience strengthened my understanding of customer discovery and market validation.</p></div>
+          <div class="timeline-date">EARLY-STAGE VENTURE</div>
+          <div><h3>Aarohan</h3><p class="timeline-role">Founder · Financial-services platform exploration</p>
+            <p>Explored a SIP and mutual-fund platform concept through conversations with financial advisers and business leaders, event participation, and early customer discovery. The experience exposed the difficulty of differentiating a financial product in a market shaped by established relationships and trusted local intermediaries.</p>
+            <p class="status-note">Presented as an early-stage venture and learning experience, not as a scaled or operating financial platform.</p>
+          </div>
         </article>
-      </div>
-    </section>
+      </section>
 
-    <section class="section-shell section-block education-section" id="education">
-      <div class="section-heading">
-        <div><p class="eyebrow">04 — EDUCATION</p><h2>Academic<br>foundation.</h2></div>
-        <p class="section-lede">A foundation in computer engineering, supported by focused work in mathematics, programming, algorithms, and computational methods.</p>
-      </div>
-      <div class="education-card">
-        <div class="education-date">MAY 2026</div>
-        <div><h3>B.Tech, Computer Engineering</h3><p>Aditya Silver Oak Institute of Technology · Silver Oak University</p><div class="education-detail"><strong>CGPA 8.16 / 10</strong><span>127 / 127 credits completed · No backlogs at graduation</span></div></div>
-      </div>
-      <div class="education-card">
-        <div class="education-date">2020 — 2023</div>
-        <div><h3>Diploma, Computer Engineering</h3><p>Silver Oak University</p></div>
-      </div>
-      <div class="skills-line"><span class="eyebrow">TECHNICAL TOOLKIT</span><p><strong>Programming</strong> Python, Rust, C/C++, JavaScript/TypeScript, SQL <i>·</i> <strong>Scientific computing</strong> NumPy, SciPy, pandas, scikit-learn, PyTorch <i>·</i> <strong>Engineering</strong> FastAPI, Flask, React, Git, Linux <i>·</i> <strong>Research areas</strong> Monte Carlo methods, optimization, risk modelling, LLM evaluation, distributed systems</p></div>
-    </section>
+      <section class="section" id="education">
+        <p class="eyebrow">05 — EDUCATION</p>
+        <h2>Education</h2>
+        <article class="timeline-item">
+          <div class="timeline-date">2023 — MAY 2026</div>
+          <div><h3>B.Tech, Computer Engineering</h3><p class="timeline-role">Silver Oak University · Ahmedabad, India</p><p><b>CGPA: 8.16 / 10</b> · 127 / 127 credits completed · All backlogs cleared at graduation.</p><p>Academic foundation in computer engineering, programming, algorithms, mathematics, and computational methods.</p></div>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-date">2020 — 2023</div>
+          <div><h3>Diploma, Computer Engineering</h3><p class="timeline-role">Silver Oak University · Ahmedabad, India</p></div>
+        </article>
+      </section>
 
-    <section class="contact-section" id="contact">
-      <div class="section-shell contact-inner">
-        <div><p class="eyebrow">05 — CONTACT</p><h2>Have a good<br><span>question?</span></h2><p class="contact-copy">I’m interested in research conversations, thoughtful engineering collaborations, and opportunities where rigorous technical work matters.</p></div>
-        <div class="contact-links">
-          <a href="https://github.com/diwanaditya" target="_blank" rel="noreferrer"><span>GitHub</span><strong>↗</strong></a>
-          <a href="mailto:"><span>Email — add your address</span><strong>↗</strong></a>
-          <a href="#home"><span>Back to top</span><strong>↑</strong></a>
+      <section class="section" id="skills">
+        <p class="eyebrow">06 — TECHNICAL PROFILE</p>
+        <h2>Methods &amp; tools</h2>
+        <div class="skill-groups">
+          <div><h3>Programming</h3><p>Python, Rust, C/C++, JavaScript, TypeScript, SQL</p></div>
+          <div><h3>Quantitative &amp; scientific computing</h3><p>NumPy, SciPy, pandas, scikit-learn, Monte Carlo methods, optimisation, statistical modelling, numerical linear algebra</p></div>
+          <div><h3>AI &amp; machine learning</h3><p>PyTorch, TensorFlow.js, LLM evaluation, multi-agent systems, representation learning, model evaluation</p></div>
+          <div><h3>Software &amp; systems</h3><p>FastAPI, Flask, React, Git, Linux, Docker, distributed systems, REST APIs, testing and reproducibility</p></div>
+          <div><h3>Research methods</h3><p>Benchmark design, ablation studies, bootstrap analysis, statistical testing, sensitivity analysis, reproducible experiments, technical writing</p></div>
         </div>
-      </div>
-    </section>
-  </main>
-  <footer class="site-footer"><div class="section-shell"><span>© <span id="year"></span> Aditya Diwan</span><span>Designed for clarity. Built with HTML, CSS & JavaScript.</span></div></footer>
+      </section>
+
+      <section class="contact section" id="contact">
+        <p class="eyebrow">CONTACT</p>
+        <h2>Research, ideas, and collaboration</h2>
+        <p>I welcome thoughtful conversations about quantitative computing, AI systems, research methods, and engineering.</p>
+        <div class="contact-actions"><a href="mailto:diwanaditya964@gmail.com">Email me</a><a href="https://github.com/diwanaditya" target="_blank" rel="noopener">GitHub profile ↗</a></div>
+      </section>
+      <footer><span>© <span id="year"></span> Aditya Diwan</span><span>Built with HTML, CSS &amp; JavaScript</span></footer>
+    </main>
+  </div>
+  <script src="script.js"></script>
 </body>
 </html>
